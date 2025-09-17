@@ -5,6 +5,7 @@
 [![npm version](https://img.shields.io/npm/v/objectstate.svg?style=flat-square)](https://www.npmjs.org/package/objectstate)
 [![js-standard-style](https://img.shields.io/badge/code%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/feross/standard)
 [![License](https://img.shields.io/npm/l/objectstate.svg?style=flat-square)](https://github.com/urbanairship/objectstate/blob/master/LICENSE)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Furbanairship%2Fobjectstate.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Furbanairship%2Fobjectstate?ref=badge_shield)
 
 ## Overview
 
@@ -148,3 +149,6 @@ to this project.
 
 This project is licensed under the Apache License, Version 2.0. See
 [LICENSE](./LICENSE) for the full license.
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Furbanairship%2Fobjectstate.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Furbanairship%2Fobjectstate?ref=badge_large)
